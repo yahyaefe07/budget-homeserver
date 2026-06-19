@@ -1,4 +1,4 @@
-# Budget Beast: Minecraft Homelab Optimization
+# Budget Beast: Minecraft Homelab 
 
 This repository contains the configuration blueprint and documentation for running a high-performance, containerized Minecraft server on heavily resource-constrained, decade-old hardware. 
 
